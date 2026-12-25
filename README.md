@@ -2,7 +2,7 @@
 
 > A modern, open-source icon library for developers and designers.
 
-**Glyphly Fonts** is a growing collection of , scalable, developer-friendly icons designed for use across websites, applications, dashboards, documentation, and creative projects.
+**Glyphly Fonts** is a growing collection of clean, scalable, developer-friendly icons designed for use across websites, applications, dashboards, documentation, and creative projects.
 
 🚧 **Status: Under Development**
 
